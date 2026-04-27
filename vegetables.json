@@ -1,0 +1,227 @@
+[
+    {
+        "name": "Tomato",
+        "type": "Vegetable",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Loamy",
+        "fertilizer": "Compost",
+        "care": "Sunlight"
+    },
+    {
+        "name": "Carrot",
+        "type": "Vegetable",
+        "water": "Low",
+        "temp": "15-25°C",
+        "soil": "Sandy",
+        "fertilizer": "Light",
+        "care": "Loose soil"
+    },
+    {
+        "name": "Spinach",
+        "type": "Vegetable",
+        "water": "Medium",
+        "temp": "15-25°C",
+        "soil": "Moist",
+        "fertilizer": "Organic",
+        "care": "Cool climate"
+    },
+    {
+        "name": "Potato",
+        "type": "Vegetable",
+        "water": "Medium",
+        "temp": "15-25°C",
+        "soil": "Loamy",
+        "fertilizer": "Balanced",
+        "care": "Well-drained"
+    },
+    {
+        "name": "Onion",
+        "type": "Vegetable",
+        "water": "Low",
+        "temp": "15-25°C",
+        "soil": "Sandy",
+        "fertilizer": "Light",
+        "care": "Dry soil"
+    },
+    {
+        "name": "Cabbage",
+        "type": "Vegetable",
+        "water": "Medium",
+        "temp": "15-25°C",
+        "soil": "Loamy",
+        "fertilizer": "Nitrogen",
+        "care": "Cool weather"
+    },
+    {
+        "name": "Brinjal",
+        "type": "Vegetable",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Loamy",
+        "fertilizer": "Compost",
+        "care": "Sunlight"
+    },
+    {
+        "name": "Beans",
+        "type": "Vegetable",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Well-drained",
+        "fertilizer": "Organic",
+        "care": "Climbing support"
+    },
+    {
+        "name": "Peas",
+        "type": "Vegetable",
+        "water": "Medium",
+        "temp": "15-25°C",
+        "soil": "Moist",
+        "fertilizer": "Light",
+        "care": "Cool climate"
+    },
+    {
+        "name": "Chilli",
+        "type": "Vegetable",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Loamy",
+        "fertilizer": "Balanced",
+        "care": "Sunlight"
+    },
+    {
+        "name": "Capsicum",
+        "type": "Vegetable",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Loamy",
+        "fertilizer": "Organic",
+        "care": "Warm climate"
+    },
+    {
+        "name": "Broccoli",
+        "type": "Vegetable",
+        "water": "Medium",
+        "temp": "15-25°C",
+        "soil": "Loamy",
+        "fertilizer": "Nitrogen",
+        "care": "Cool climate"
+    },
+    {
+        "name": "Cauliflower",
+        "type": "Vegetable",
+        "water": "Medium",
+        "temp": "15-25°C",
+        "soil": "Loamy",
+        "fertilizer": "Balanced",
+        "care": "Cool weather"
+    },
+    {
+        "name": "Radish",
+        "type": "Vegetable",
+        "water": "Low",
+        "temp": "15-25°C",
+        "soil": "Sandy",
+        "fertilizer": "Light",
+        "care": "Loose soil"
+    },
+    {
+        "name": "Beetroot",
+        "type": "Vegetable",
+        "water": "Medium",
+        "temp": "15-25°C",
+        "soil": "Loamy",
+        "fertilizer": "Organic",
+        "care": "Cool climate"
+    },
+    {
+        "name": "Pumpkin",
+        "type": "Vegetable",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Sandy",
+        "fertilizer": "Compost",
+        "care": "Wide space"
+    },
+    {
+        "name": "Cucumber",
+        "type": "Vegetable",
+        "water": "High",
+        "temp": "20-30°C",
+        "soil": "Well-drained",
+        "fertilizer": "Organic",
+        "care": "Climber"
+    },
+    {
+        "name": "Bottle Gourd",
+        "type": "Vegetable",
+        "water": "Medium",
+        "temp": "25-35°C",
+        "soil": "Loamy",
+        "fertilizer": "Compost",
+        "care": "Climbing support"
+    },
+    {
+        "name": "Ridge Gourd",
+        "type": "Vegetable",
+        "water": "Medium",
+        "temp": "25-35°C",
+        "soil": "Loamy",
+        "fertilizer": "Organic",
+        "care": "Climber"
+    },
+    {
+        "name": "Bitter Gourd",
+        "type": "Vegetable",
+        "water": "Medium",
+        "temp": "25-35°C",
+        "soil": "Loamy",
+        "fertilizer": "Balanced",
+        "care": "Climber"
+    },
+    {
+        "name": "Drumstick",
+        "type": "Vegetable",
+        "water": "Low",
+        "temp": "25-35°C",
+        "soil": "Sandy",
+        "fertilizer": "Organic",
+        "care": "Dry conditions"
+    },
+    {
+        "name": "Okra",
+        "type": "Vegetable",
+        "water": "Medium",
+        "temp": "25-35°C",
+        "soil": "Loamy",
+        "fertilizer": "Compost",
+        "care": "Sunlight"
+    },
+    {
+        "name": "Turnip",
+        "type": "Vegetable",
+        "water": "Medium",
+        "temp": "15-25°C",
+        "soil": "Loamy",
+        "fertilizer": "Balanced",
+        "care": "Cool climate"
+    },
+    {
+        "name": "Sweet Corn",
+        "type": "Vegetable",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Loamy",
+        "fertilizer": "Nitrogen",
+        "care": "Sunlight"
+    },
+    {
+        "name": "Garlic",
+        "type": "Vegetable",
+        "water": "Low",
+        "temp": "15-25°C",
+        "soil": "Sandy",
+        "fertilizer": "Light",
+        "care": "Dry soil"
+    }
+]

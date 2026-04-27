@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Plant Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- LOGIN CHECK -->
+    <script>
+        if (localStorage.getItem("isLoggedIn") !== "true") {
+            window.location.href = "login.html";
+        }
+    </script>
+</head>
+
+<body>
+
+    <!-- Loader -->
+    <div id="loader">
+        <div class="spinner"></div>
+        <h2>🌱 Smart Plant Health...</h2>
+    </div>
+
+    <div id="mainContent" style="display:none;">
+
+        <div class="container">
+
+            <!-- Sidebar (RESTORED FULL MENU) -->
+            <div class="sidebar">
+                <h2>🌿 Plant Monitor</h2>
+
+                <p>👤 Welcome, <span id="user"></span></p>
+
+                <ul>
+                    <li onclick="showHome()">Home</li>
+                    <li onclick="showDashboard()">Dashboard</li>
+                    <li onclick="showAnalytics()">Analytics</li>
+                    <li onclick="showAboutus()">about us</li>
+                    <li onclick="logout()">🚪 Logout</li>
+                </ul>
+            </div>
+
+            <!-- MAIN AREA -->
+            <div class="main">
+
+                <!-- ================= HOME ================= -->
+                <div id="homePage">
+
+                    <h1>🌱 Smart Plant Dashboard</h1>
+
+                    <div class="cards">
+                        <div class="card">
+                            <h3>Soil Moisture</h3>
+                            <p id="moisture">20%</p>
+                        </div>
+
+                        <div class="card">
+                            <h3>Temperature</h3>
+                            <p id="temp">50°C</p>
+                        </div>
+
+                        <div class="card">
+                            <h3>Humidity</h3>
+                            <p id="humidity">70%</p>
+                        </div>
+                    </div>
+
+
+                    <div class="status" id="status">
+                        💧 Needs Water
+                    </div>
+
+                    <div class="inputs-container">
+
+                        <!-- SEARCH -->
+                        <div class="box">
+                            <h3>🌱 Plant Search</h3>
+
+                            <div class="search-box">
+                                <input type="text" id="searchPlant" placeholder="Search plant..."
+                                    onkeyup="searchPlant()">
+
+                                <div id="results" class="search-results"></div>
+                            </div>
+
+                            <!-- SENSOR -->
+                            <div class="box">
+                                <h3>📊 Sensor Data</h3>
+                                <input type="number" id="m" placeholder="Moisture %">
+                                <input type="number" id="t" placeholder="Temp °C">
+                                <input type="number" id="h" placeholder="Humidity %">
+
+                                <button onclick="updateData()">Update</button>
+                            </div>
+                        </div>
+
+                        <!-- EXTRA (UNCHANGED ORIGINAL STYLE) -->
+                        <div class="extra-section">
+
+                            <div class="image-card">
+                                <img src="https://cdn-icons-png.flaticon.com/512/2909/2909762.png">
+                                <h3>Plant Monitoring</h3>
+                                <p>Track soil moisture, temperature and humidity in real-time.</p>
+                            </div>
+
+                            <div class="info-card">
+                                <h2>🌿 Smart Plant Care</h2>
+                                <p>Keep your plants healthy by monitoring water levels and environmental conditions.</p>
+                                <img src="https://cdn-icons-png.flaticon.com/512/628/628324.png">
+                                <p>💡 Tip: Water your plant when moisture is below 30%.</p>
+                            </div>
+
+                            <div class="new-card">
+                                <img src="https://cdn-icons-png.flaticon.com/512/415/415733.png">
+                                <h3>Vertical Farming</h3>
+                                <p>Grow plants efficiently using stacked layers and controlled environment.</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                <div id="dashboardPage" style="display:none;">
+
+                    <h1>📊 Smart Analytics Dashboard</h1>
+
+                    <!-- TOP CARDS -->
+                    <div class="cards">
+                        <div class="card" id="totalPlants">🌱 Total Plants: 0</div>
+                        <div class="card" id="avgWater">💧 Avg Water: --</div>
+                        <div class="card" id="avgTemp">🌡 Avg Temp: --</div>
+                    </div>
+
+                    <!-- ===== TOP GRID ===== -->
+                    <div class="dashboard-grid">
+
+                        <!-- WEATHER -->
+                        <div class="dash-box">
+                            <h3>🌤 Weather</h3>
+                            <h2 id="tempDisplay">--°C</h2>
+                            <p id="humidityDisplay">Humidity: --%</p>
+                        </div>
+
+                        <!-- GROWTH GRAPH -->
+                        <div class="dash-box big">
+                            <h3>📈 Plant Growth</h3>
+                            <canvas id="growthChart"></canvas>
+                        </div>
+
+                        <!-- IMAGE -->
+                        <div class="dash-box smart-img-box">
+                            <img src="farm.jpeg">
+                            <h3>Smart Farming</h3>
+                            <p>AI-powered crop monitoring</p>
+                        </div>
+
+                    </div>
+
+                    <!-- ===== INPUT + AI ===== -->
+                    <div class="dashboard-bottom">
+
+                        <!-- INPUT -->
+                        <div class="dash-box">
+                            <h3>🤖 Enter Plant Conditions</h3>
+
+                            <input id="aiM" placeholder="Moisture %" type="number">
+                            <input id="aiT" placeholder="Temperature °C" type="number">
+                            <input id="aiH" placeholder="Humidity %" type="number">
+
+                            <button onclick="runAI()">Analyze</button>
+                        </div>
+
+                        <!-- AI OUTPUT -->
+                        <div class="dash-box">
+                            <h3>🤖 AI Recommendation</h3>
+                            <p id="aiAdvice">Enter values and click Analyze...</p>
+                        </div>
+
+                    </div>
+
+                    <!-- ===== PRODUCTION ===== -->
+                    <div class="dash-box">
+                        <h3>📊 Production Summary</h3>
+                        <canvas id="mainChart"></canvas>
+                    </div>
+
+                    <!-- ===== WEEKLY ===== -->
+                    <div class="dashboard-bottom">
+
+                        <div class="dash-box">
+                            <h3>📅 Weekly Activity</h3>
+                            <canvas id="lineChart"></canvas>
+                        </div>
+
+                    </div>
+
+                </div>
+                <!-- ================= ANALYTICS ================= -->
+                <div id="analyticsPage" style="display:none; padding:20px;">
+
+                    <h1>📊 Plant Analytics</h1>
+
+                    <!-- CATEGORY CARDS -->
+                    <div class="analytics-cards">
+
+                        <div class="plant-card" onclick="filterCategory('flowers')">
+                            <svg width="70" height="70" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                                <!-- stem -->
+                                <path d="M32 30 L32 58" stroke="#2e7d32" stroke-width="3" stroke-linecap="round" />
+                                <!-- leaves -->
+                                <path d="M32 42 C20 38, 18 28, 30 30" fill="#66bb6a" />
+                                <path d="M32 46 C44 42, 46 32, 34 34" fill="#66bb6a" />
+                                <!-- tulip petals -->
+                                <path
+                                    d="M32 8 C26 14, 24 20, 28 26 C30 22, 32 20, 32 16 C32 20, 34 22, 36 26 C40 20, 38 14, 32 8Z"
+                                    fill="#e91e63" />
+                                <!-- base -->
+                                <ellipse cx="32" cy="28" rx="8" ry="4" fill="#43a047" />
+                            </svg>
+                            <h3>Flowers</h3>
+                            <p>Growth Analytics</p>
+                            <div class="mini-bar"><span style="width:70%"></span></div>
+                        </div>
+
+                        <div class="plant-card" onclick="filterCategory('fruits')">
+                            <img src="https://cdn-icons-png.flaticon.com/512/135/135620.png">
+                            <h3>Fruits</h3>
+                            <p>Yield Insights</p>
+                            <div class="mini-bar"><span style="width:70%"></span></div>
+                        </div>
+
+                        <div class="plant-card" onclick="filterCategory('vegetables')">
+                            <img src="https://cdn-icons-png.flaticon.com/512/2909/2909765.png">
+                            <h3>Vegetables</h3>
+                            <p>Performance Data</p>
+                            <div class="mini-bar"><span style="width:65%"></span></div>
+                        </div>
+
+                        <div class="plant-card" onclick="filterCategory('others')">
+                            <img src="https://img.icons8.com/color/96/wheat.png">
+                            <h3>Others</h3>
+                            <p>Mixed Analysis</p>
+                            <div class="mini-bar"><span style="width:60%"></span></div>
+                        </div>
+
+                    </div>
+
+                    <!-- ✅ WEEKLY GRAPH (MOVED INSIDE) -->
+                    <!-- 🔥 TOP ROW (GRAPH + AI SIDE BY SIDE) -->
+                    <div class="analytics-row">
+
+                        <!-- WEEKLY GRAPH -->
+                        <div class="dash-box chart-wrapper">
+                            <h3>📈 Weekly Growth Comparison</h3>
+                            <canvas id="analyticsChart"></canvas>
+                        </div>
+
+                        <!-- AI INSIGHTS -->
+                        <div class="dash-box">
+                            <h3>🤖 AI Insights</h3>
+                            <p id="analyticsAI">Loading analysis...</p>
+                        </div>
+
+                    </div>
+
+                    <!-- 🔥 CATEGORY GRAPH (FULL WIDTH BELOW) -->
+                    <div class="dash-box chart-wrapper" style="margin-top:20px;">
+                        <h3>📊 Category Performance</h3>
+                        <canvas id="categoryChart"></canvas>
+                    </div>
+
+                    <div class="dash-box">
+                        <h3>💬 Smart Plant Assistant (Edge AI)</h3>
+
+                        <div id="chatBox"
+                            style="height:150px; overflow-y:auto; background:#f5f5f5; padding:10px; border-radius:10px; margin-bottom:10px;">
+                            <p><b>AI:</b> Ask me about your plant 🌱</p>
+                        </div>
+
+                        <input id="chatInput" placeholder="Ask something..." style="width:70%;">
+                        <button onclick="askAI()">Send</button>
+                    </div>
+                </div>
+                <div id="aboutPage" style="display:none; padding:20px;">
+
+                    <h1>🌿 About Smart Plant Monitor</h1>
+
+                    <!-- INTRO SECTION -->
+                    <div class="about-section">
+                        <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399" />
+                        <div>
+                            <h2>🌱 Our Mission</h2>
+                            <p>
+                                Smart Plant Monitor is an intelligent agriculture-based system designed to help farmers
+                                and plant enthusiasts monitor plant health using real-time environmental data.
+                                Our goal is to simplify plant care by using smart analytics and AI-based
+                                recommendations.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- SYSTEM WORKING -->
+                    <div class="about-section reverse">
+                        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" />
+                        <div>
+                            <h2>⚙ How It Works</h2>
+                            <p>
+                                The system collects key parameters such as soil moisture, temperature, and humidity.
+                                These values are analyzed to determine plant conditions and generate insights.
+                                Based on these inputs, the system provides recommendations like watering schedules,
+                                sunlight adjustments, and temperature control.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- FEATURES -->
+                    <div class="about-section">
+                        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9" />
+                        <div>
+                            <h2>📊 Key Features</h2>
+                            <ul>
+                                <li>✔ Real-time plant monitoring</li>
+                                <li>✔ AI-based plant health analysis</li>
+                                <li>✔ Interactive dashboards & charts</li>
+                                <li>✔ Weekly growth tracking</li>
+                                <li>✔ Smart recommendations for plant care</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- BENEFITS -->
+                    <div class="about-section reverse">
+                        <img src="https://images.unsplash.com/photo-1523741543316-beb7fc7023d8" />
+                        <div>
+                            <h2>🌾 Why This Project?</h2>
+                            <p>
+                                With increasing demand for sustainable agriculture, this system helps in efficient
+                                water usage, better crop yield, and reduced human effort. It supports smart farming
+                                practices and promotes eco-friendly solutions using technology.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

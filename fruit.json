@@ -1,0 +1,227 @@
+[
+    {
+        "name": "Mango",
+        "type": "Fruit",
+        "water": "Medium",
+        "temp": "25-35°C",
+        "soil": "Loamy",
+        "fertilizer": "Organic compost",
+        "care": "Full sunlight"
+    },
+    {
+        "name": "Apple",
+        "type": "Fruit",
+        "water": "Medium",
+        "temp": "15-25°C",
+        "soil": "Well-drained",
+        "fertilizer": "Nitrogen",
+        "care": "Cool climate"
+    },
+    {
+        "name": "Banana",
+        "type": "Fruit",
+        "water": "High",
+        "temp": "25-35°C",
+        "soil": "Rich",
+        "fertilizer": "Potassium",
+        "care": "Frequent watering"
+    },
+    {
+        "name": "Orange",
+        "type": "Fruit",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Loamy",
+        "fertilizer": "Citrus feed",
+        "care": "Sunlight"
+    },
+    {
+        "name": "Papaya",
+        "type": "Fruit",
+        "water": "Medium",
+        "temp": "25-35°C",
+        "soil": "Well-drained",
+        "fertilizer": "Compost",
+        "care": "Warm climate"
+    },
+    {
+        "name": "Grapes",
+        "type": "Fruit",
+        "water": "Low",
+        "temp": "20-30°C",
+        "soil": "Sandy",
+        "fertilizer": "Balanced",
+        "care": "Climbing support"
+    },
+    {
+        "name": "Pineapple",
+        "type": "Fruit",
+        "water": "Low",
+        "temp": "20-30°C",
+        "soil": "Sandy",
+        "fertilizer": "Light",
+        "care": "Dry soil"
+    },
+    {
+        "name": "Strawberry",
+        "type": "Fruit",
+        "water": "Medium",
+        "temp": "15-25°C",
+        "soil": "Loamy",
+        "fertilizer": "Organic",
+        "care": "Cool shade"
+    },
+    {
+        "name": "Guava",
+        "type": "Fruit",
+        "water": "Medium",
+        "temp": "25-35°C",
+        "soil": "Well-drained",
+        "fertilizer": "Compost",
+        "care": "Sunlight"
+    },
+    {
+        "name": "Watermelon",
+        "type": "Fruit",
+        "water": "High",
+        "temp": "25-35°C",
+        "soil": "Sandy",
+        "fertilizer": "Nitrogen",
+        "care": "Wide space"
+    },
+    {
+        "name": "Pomegranate",
+        "type": "Fruit",
+        "water": "Low",
+        "temp": "25-35°C",
+        "soil": "Well-drained",
+        "fertilizer": "Organic",
+        "care": "Dry conditions"
+    },
+    {
+        "name": "Cherry",
+        "type": "Fruit",
+        "water": "Medium",
+        "temp": "15-25°C",
+        "soil": "Loamy",
+        "fertilizer": "Balanced",
+        "care": "Cool climate"
+    },
+    {
+        "name": "Peach",
+        "type": "Fruit",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Loamy",
+        "fertilizer": "Compost",
+        "care": "Sunlight"
+    },
+    {
+        "name": "Plum",
+        "type": "Fruit",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Well-drained",
+        "fertilizer": "Organic",
+        "care": "Moderate watering"
+    },
+    {
+        "name": "Kiwi",
+        "type": "Fruit",
+        "water": "Medium",
+        "temp": "15-25°C",
+        "soil": "Loamy",
+        "fertilizer": "Balanced",
+        "care": "Climbing support"
+    },
+    {
+        "name": "Dragon Fruit",
+        "type": "Fruit",
+        "water": "Low",
+        "temp": "25-35°C",
+        "soil": "Sandy",
+        "fertilizer": "Light",
+        "care": "Dry climate"
+    },
+    {
+        "name": "Lychee",
+        "type": "Fruit",
+        "water": "Medium",
+        "temp": "25-35°C",
+        "soil": "Loamy",
+        "fertilizer": "Organic",
+        "care": "Humid climate"
+    },
+    {
+        "name": "Fig",
+        "type": "Fruit",
+        "water": "Low",
+        "temp": "25-35°C",
+        "soil": "Well-drained",
+        "fertilizer": "Minimal",
+        "care": "Dry soil"
+    },
+    {
+        "name": "Apricot",
+        "type": "Fruit",
+        "water": "Medium",
+        "temp": "15-25°C",
+        "soil": "Loamy",
+        "fertilizer": "Balanced",
+        "care": "Cool climate"
+    },
+    {
+        "name": "Coconut",
+        "type": "Fruit",
+        "water": "High",
+        "temp": "25-35°C",
+        "soil": "Sandy",
+        "fertilizer": "Potassium",
+        "care": "Coastal climate"
+    },
+    {
+        "name": "Custard Apple",
+        "type": "Fruit",
+        "water": "Medium",
+        "temp": "25-35°C",
+        "soil": "Well-drained",
+        "fertilizer": "Organic",
+        "care": "Warm climate"
+    },
+    {
+        "name": "Jackfruit",
+        "type": "Fruit",
+        "water": "Medium",
+        "temp": "25-35°C",
+        "soil": "Loamy",
+        "fertilizer": "Compost",
+        "care": "Sunlight"
+    },
+    {
+        "name": "Sapota",
+        "type": "Fruit",
+        "water": "Medium",
+        "temp": "25-35°C",
+        "soil": "Well-drained",
+        "fertilizer": "Organic",
+        "care": "Warm climate"
+    },
+    {
+        "name": "Mulberry",
+        "type": "Fruit",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Loamy",
+        "fertilizer": "Balanced",
+        "care": "Moderate water"
+    },
+    {
+        "name": "Blackberry",
+        "type": "Fruit",
+        "water": "Medium",
+        "temp": "15-25°C",
+        "soil": "Well-drained",
+        "fertilizer": "Organic",
+        "care": "Cool climate"
+    }
+]

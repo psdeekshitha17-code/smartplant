@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Login</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: linear-gradient(135deg, #0f3d2e, #66bb6a);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login-box {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            width: 300px;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            background: #2e7d32;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1b5e20;
+        }
+
+        #otpSection {
+            display: none;
+        }
+
+        #message {
+            color: green;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        a {
+            color: #2e7d32;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-box">
+
+        <h2>🌱 Smart Login</h2>
+
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="sendOTP()">Send OTP</button>
+
+        <p id="message"></p>
+
+        <div id="otpSection">
+            <input type="number" id="otp" placeholder="Enter OTP">
+            <button onclick="login()">Verify & Login</button>
+        </div>
+
+        <p>Don't have account? <a href="register.html">Register</a></p>
+
+    </div>
+
+    <script>
+        let generatedOTP = "";
+
+        // SEND OTP
+        function sendOTP() {
+            let user = document.getElementById("username").value;
+            let pass = document.getElementById("password").value;
+
+            let storedUser = localStorage.getItem("username");
+            let storedPass = localStorage.getItem("password");
+
+            if (user === storedUser && pass === storedPass) {
+
+                generatedOTP = Math.floor(1000 + Math.random() * 9000);
+
+                // SHOW OTP ON SCREEN
+                document.getElementById("message").innerText =
+                    "Your OTP is: " + generatedOTP + " (for testing)";
+
+                // SHOW OTP INPUT BOX
+                document.getElementById("otpSection").style.display = "block";
+
+            } else {
+                alert("Invalid username or password ❌");
+            }
+        }
+
+        // LOGIN VERIFY
+        function login() {
+            let otp = document.getElementById("otp").value;
+
+            if (otp === "") {
+                alert("Please enter OTP ⚠️");
+                return;
+            }
+
+            if (otp == generatedOTP) {
+                localStorage.setItem("isLoggedIn", "true");
+
+                alert("Login successful ✅");
+
+                window.location.href = "index.html";
+            } else {
+                alert("Wrong OTP ❌");
+            }
+        }
+    </script>
+
+</body>
+
+</html>

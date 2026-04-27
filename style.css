@@ -1,0 +1,458 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f5f7f6;
+}
+
+.container {
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background: #0f3d2e;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin: 15px 0;
+    cursor: pointer;
+}
+
+/* Main */
+.main {
+    flex: 1;
+    padding: 12px;
+    height: 100vh;
+    overflow-y: auto;
+    /* allow vertical scroll */
+    overflow-x: hidden;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 150px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Status */
+.status {
+    margin-top: 20px;
+    padding: 20px;
+    background: #d4f5d0;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+/* Inputs */
+.inputs {
+    margin-top: 20px;
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+}
+
+.inputs-container {
+    display: flex;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.box {
+    flex: 1;
+}
+
+button {
+    padding: 10px 20px;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.extra-section {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+/* Left image card */
+.image-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 250px;
+    text-align: center;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.image-card img {
+    width: 120px;
+    margin-bottom: 10px;
+}
+
+/* Right info card */
+.info-card {
+    flex: 1;
+    background: linear-gradient(135deg, #2e7d32, #66bb6a);
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.info-card img {
+    width: 100px;
+    margin: 10px 0;
+}
+
+/* New card */
+.new-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 220px;
+    text-align: center;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.new-card img {
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+/* Loader Screen */
+#loader {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background: #0f3d2e;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    z-index: 999;
+}
+
+/* Spinner */
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #fff;
+    border-top: 5px solid #66bb6a;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 15px;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.chart-container {
+    margin-top: 30px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 80%;
+}
+
+/* AUTH PAGE */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f5f7f6;
+}
+
+.auth-box {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.auth-box h2 {
+    color: #2e7d32;
+}
+
+.auth-box input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.auth-box button {
+    width: 100%;
+    padding: 10px;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.auth-box p {
+    margin-top: 10px;
+    color: #2e7d32;
+    cursor: pointer;
+}
+
+.search-box {
+    position: relative;
+    width: 90%;
+}
+
+.search-results {
+    display: none;
+    position: absolute;
+    top: 40px;
+    width: 100%;
+    background: white;
+    border-radius: 10px;
+    max-height: 250px;
+    overflow-y: auto;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+}
+
+.result-item {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+.result-item:hover {
+    background: #f0f0f0;
+}
+
+#homePage,
+#dashboardPage {
+    width: 100%;
+}
+
+/* ================= DASHBOARD FINAL FIX ================= */
+
+/* Fix sidebar scrolling issue */
+.sidebar {
+    height: auto;
+    min-height: 100vh;
+}
+
+/* Fix wrong chart-container width (dashboard only) */
+#dashboardPage .chart-container {
+    width: 100%;
+}
+
+/* Improve dashboard grid */
+#dashboardPage .dashboard-grid {
+    display: grid;
+    grid-template-columns: 220px 1fr 220px;
+    gap: 20px;
+}
+
+/* Bottom section layout */
+#dashboardPage .dashboard-bottom {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+/* Uniform box height */
+#dashboardPage .dash-box {
+    height: 100%;
+}
+
+
+/* Prevent graph stretching bug */
+#dashboardPage canvas {
+    width: 100% !important;
+    height: 220px !important;
+}
+
+.dash-box.big {
+    height: 260px !important;
+}
+
+/* Make cards aligned properly */
+#dashboardPage .cards {
+    margin-bottom: 20px;
+}
+
+/* Center image nicely */
+#dashboardPage .dash-box img {
+    width: 120px;
+    display: block;
+    margin: 10px auto;
+}
+
+#dashboardPage .dashboard-grid {
+    display: grid;
+    grid-template-columns: 220px 2fr 320px;
+    /* 🔥 FIX */
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.smart-img-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.smart-img-box img {
+    width: 100%;
+    height: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.analytics-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.plant-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.plant-card img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.plant-card:hover {
+    transform: translateY(-5px);
+}
+
+.plant-card img {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 10px;
+}
+
+/* mini progress bar */
+.mini-bar {
+    width: 100%;
+    height: 6px;
+    background: #eee;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.mini-bar span {
+    display: block;
+    height: 100%;
+    background: #2e7d32;
+    border-radius: 5px;
+}
+
+
+#analyticsPage canvas {
+    width: 100% !important;
+    height: 250px !important;
+}
+
+#analyticsPage .dash-box {
+    max-width: 800px;
+}
+
+.chart-wrapper {
+    width: 100%;
+    max-width: 700px;
+    /* control width */
+    height: 300px;
+    /* control height */
+}
+
+.chart-wrapper canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+#homePage,
+#dashboardPage,
+#analyticsPage {
+    width: 100%;
+}
+
+.analytics-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.analytics-row .dash-box {
+    height: 100%;
+}
+
+.analytics-row canvas {
+    height: 250px !important;
+}
+
+
+.about-section {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    align-items: center;
+}
+
+.about-section img {
+    width: 300px;
+    height: 200px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.about-section div {
+    flex: 1;
+}
+
+.about-section.reverse {
+    flex-direction: row-reverse;
+}

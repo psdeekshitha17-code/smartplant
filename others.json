@@ -1,0 +1,227 @@
+[
+    {
+        "name": "Tulsi",
+        "type": "Herb",
+        "water": "Low",
+        "temp": "25-35°C",
+        "soil": "Dry",
+        "fertilizer": "Organic",
+        "care": "Sunlight"
+    },
+    {
+        "name": "Aloe Vera",
+        "type": "Medicinal",
+        "water": "Low",
+        "temp": "20-30°C",
+        "soil": "Sandy",
+        "fertilizer": "Light",
+        "care": "Avoid overwatering"
+    },
+    {
+        "name": "Cactus",
+        "type": "Indoor",
+        "water": "Very Low",
+        "temp": "30-40°C",
+        "soil": "Sandy",
+        "fertilizer": "Minimal",
+        "care": "Dry conditions"
+    },
+    {
+        "name": "Mint",
+        "type": "Herb",
+        "water": "High",
+        "temp": "20-30°C",
+        "soil": "Moist",
+        "fertilizer": "Organic",
+        "care": "Frequent watering"
+    },
+    {
+        "name": "Neem",
+        "type": "Tree",
+        "water": "Low",
+        "temp": "25-35°C",
+        "soil": "Dry",
+        "fertilizer": "None",
+        "care": "Low maintenance"
+    },
+    {
+        "name": "Bamboo",
+        "type": "Indoor",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Moist",
+        "fertilizer": "Light",
+        "care": "Keep water level"
+    },
+    {
+        "name": "Snake Plant",
+        "type": "Indoor",
+        "water": "Low",
+        "temp": "20-30°C",
+        "soil": "Sandy",
+        "fertilizer": "Light",
+        "care": "Very low care"
+    },
+    {
+        "name": "Money Plant",
+        "type": "Indoor",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Moist",
+        "fertilizer": "Liquid",
+        "care": "Indoor light"
+    },
+    {
+        "name": "Coriander",
+        "type": "Herb",
+        "water": "Medium",
+        "temp": "15-25°C",
+        "soil": "Loamy",
+        "fertilizer": "Organic",
+        "care": "Cool climate"
+    },
+    {
+        "name": "Fern",
+        "type": "Indoor",
+        "water": "High",
+        "temp": "18-25°C",
+        "soil": "Moist",
+        "fertilizer": "Light",
+        "care": "Shade"
+    },
+    {
+        "name": "Basil",
+        "type": "Herb",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Well-drained",
+        "fertilizer": "Organic",
+        "care": "Sunlight"
+    },
+    {
+        "name": "Thyme",
+        "type": "Herb",
+        "water": "Low",
+        "temp": "20-30°C",
+        "soil": "Sandy",
+        "fertilizer": "Light",
+        "care": "Dry soil"
+    },
+    {
+        "name": "Rosemary",
+        "type": "Herb",
+        "water": "Low",
+        "temp": "20-30°C",
+        "soil": "Sandy",
+        "fertilizer": "Minimal",
+        "care": "Sunlight"
+    },
+    {
+        "name": "Sage",
+        "type": "Herb",
+        "water": "Low",
+        "temp": "20-30°C",
+        "soil": "Well-drained",
+        "fertilizer": "Light",
+        "care": "Dry soil"
+    },
+    {
+        "name": "Lavender Herb",
+        "type": "Herb",
+        "water": "Low",
+        "temp": "20-30°C",
+        "soil": "Sandy",
+        "fertilizer": "Minimal",
+        "care": "Sunlight"
+    },
+    {
+        "name": "Lemongrass",
+        "type": "Herb",
+        "water": "Medium",
+        "temp": "25-35°C",
+        "soil": "Loamy",
+        "fertilizer": "Organic",
+        "care": "Warm climate"
+    },
+    {
+        "name": "Ashwagandha",
+        "type": "Medicinal",
+        "water": "Low",
+        "temp": "20-30°C",
+        "soil": "Sandy",
+        "fertilizer": "Light",
+        "care": "Dry soil"
+    },
+    {
+        "name": "Turmeric",
+        "type": "Medicinal",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Loamy",
+        "fertilizer": "Organic",
+        "care": "Moist soil"
+    },
+    {
+        "name": "Ginger",
+        "type": "Medicinal",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Loamy",
+        "fertilizer": "Organic",
+        "care": "Warm climate"
+    },
+    {
+        "name": "Holy Basil",
+        "type": "Medicinal",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Loamy",
+        "fertilizer": "Organic",
+        "care": "Sunlight"
+    },
+    {
+        "name": "Areca Palm",
+        "type": "Indoor",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Well-drained",
+        "fertilizer": "Liquid",
+        "care": "Indoor light"
+    },
+    {
+        "name": "Peace Lily",
+        "type": "Indoor",
+        "water": "Medium",
+        "temp": "18-25°C",
+        "soil": "Moist",
+        "fertilizer": "Organic",
+        "care": "Shade"
+    },
+    {
+        "name": "Spider Plant",
+        "type": "Indoor",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Well-drained",
+        "fertilizer": "Light",
+        "care": "Indoor light"
+    },
+    {
+        "name": "ZZ Plant",
+        "type": "Indoor",
+        "water": "Low",
+        "temp": "20-30°C",
+        "soil": "Sandy",
+        "fertilizer": "Minimal",
+        "care": "Low maintenance"
+    },
+    {
+        "name": "Rubber Plant",
+        "type": "Indoor",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Well-drained",
+        "fertilizer": "Organic",
+        "care": "Indirect light"
+    }
+]

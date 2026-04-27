@@ -1,0 +1,227 @@
+[
+    {
+        "name": "Rose",
+        "type": "Flower",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Loamy",
+        "fertilizer": "Compost",
+        "care": "Sunlight and pruning"
+    },
+    {
+        "name": "Lily",
+        "type": "Flower",
+        "water": "High",
+        "temp": "18-25°C",
+        "soil": "Moist",
+        "fertilizer": "Liquid",
+        "care": "Keep moist"
+    },
+    {
+        "name": "Sunflower",
+        "type": "Flower",
+        "water": "Medium",
+        "temp": "25-35°C",
+        "soil": "Well-drained",
+        "fertilizer": "Nitrogen",
+        "care": "Full sun"
+    },
+    {
+        "name": "Jasmine",
+        "type": "Flower",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Well-drained",
+        "fertilizer": "Organic",
+        "care": "Trim regularly"
+    },
+    {
+        "name": "Marigold",
+        "type": "Flower",
+        "water": "Low",
+        "temp": "20-30°C",
+        "soil": "Sandy",
+        "fertilizer": "Balanced",
+        "care": "Easy care"
+    },
+    {
+        "name": "Tulip",
+        "type": "Flower",
+        "water": "Medium",
+        "temp": "15-20°C",
+        "soil": "Loamy",
+        "fertilizer": "Bulb feed",
+        "care": "Cool climate"
+    },
+    {
+        "name": "Daisy",
+        "type": "Flower",
+        "water": "Medium",
+        "temp": "18-25°C",
+        "soil": "Well-drained",
+        "fertilizer": "General",
+        "care": "Moderate water"
+    },
+    {
+        "name": "Hibiscus",
+        "type": "Flower",
+        "water": "High",
+        "temp": "25-35°C",
+        "soil": "Loamy",
+        "fertilizer": "Potassium",
+        "care": "Sun + water"
+    },
+    {
+        "name": "Orchid",
+        "type": "Flower",
+        "water": "Low",
+        "temp": "18-28°C",
+        "soil": "Bark mix",
+        "fertilizer": "Orchid feed",
+        "care": "Avoid overwater"
+    },
+    {
+        "name": "Lavender",
+        "type": "Flower",
+        "water": "Low",
+        "temp": "20-30°C",
+        "soil": "Sandy",
+        "fertilizer": "Light",
+        "care": "Dry soil"
+    },
+    {
+        "name": "Chrysanthemum",
+        "type": "Flower",
+        "water": "Medium",
+        "temp": "15-25°C",
+        "soil": "Loamy",
+        "fertilizer": "Balanced",
+        "care": "Sunlight"
+    },
+    {
+        "name": "Petunia",
+        "type": "Flower",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Well-drained",
+        "fertilizer": "Liquid",
+        "care": "Frequent watering"
+    },
+    {
+        "name": "Zinnia",
+        "type": "Flower",
+        "water": "Low",
+        "temp": "25-35°C",
+        "soil": "Sandy",
+        "fertilizer": "Light",
+        "care": "Full sun"
+    },
+    {
+        "name": "Begonia",
+        "type": "Flower",
+        "water": "Medium",
+        "temp": "18-25°C",
+        "soil": "Moist",
+        "fertilizer": "Organic",
+        "care": "Shade"
+    },
+    {
+        "name": "Geranium",
+        "type": "Flower",
+        "water": "Low",
+        "temp": "20-30°C",
+        "soil": "Well-drained",
+        "fertilizer": "Balanced",
+        "care": "Sunlight"
+    },
+    {
+        "name": "Cosmos",
+        "type": "Flower",
+        "water": "Low",
+        "temp": "20-30°C",
+        "soil": "Sandy",
+        "fertilizer": "Minimal",
+        "care": "Low care"
+    },
+    {
+        "name": "Pansy",
+        "type": "Flower",
+        "water": "Medium",
+        "temp": "10-20°C",
+        "soil": "Loamy",
+        "fertilizer": "General",
+        "care": "Cool climate"
+    },
+    {
+        "name": "Carnation",
+        "type": "Flower",
+        "water": "Medium",
+        "temp": "15-25°C",
+        "soil": "Well-drained",
+        "fertilizer": "Balanced",
+        "care": "Sunlight"
+    },
+    {
+        "name": "Dahlia",
+        "type": "Flower",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Loamy",
+        "fertilizer": "Organic",
+        "care": "Regular water"
+    },
+    {
+        "name": "Peony",
+        "type": "Flower",
+        "water": "Medium",
+        "temp": "15-25°C",
+        "soil": "Loamy",
+        "fertilizer": "Compost",
+        "care": "Cool climate"
+    },
+    {
+        "name": "Anthurium",
+        "type": "Flower",
+        "water": "Medium",
+        "temp": "20-30°C",
+        "soil": "Moist",
+        "fertilizer": "Liquid",
+        "care": "Indoor shade"
+    },
+    {
+        "name": "Gardenia",
+        "type": "Flower",
+        "water": "High",
+        "temp": "20-30°C",
+        "soil": "Acidic",
+        "fertilizer": "Organic",
+        "care": "Moist soil"
+    },
+    {
+        "name": "Bougainvillea",
+        "type": "Flower",
+        "water": "Low",
+        "temp": "25-35°C",
+        "soil": "Sandy",
+        "fertilizer": "Light",
+        "care": "Dry conditions"
+    },
+    {
+        "name": "Bluebell",
+        "type": "Flower",
+        "water": "Medium",
+        "temp": "15-25°C",
+        "soil": "Loamy",
+        "fertilizer": "Balanced",
+        "care": "Shade"
+    },
+    {
+        "name": "Foxglove",
+        "type": "Flower",
+        "water": "Medium",
+        "temp": "15-25°C",
+        "soil": "Well-drained",
+        "fertilizer": "General",
+        "care": "Partial sun"
+    }
+]
